@@ -127,3 +127,15 @@ main:has(.vgrid) { max-width: 1060px; }
 .page-about h1 { font-size: 1.9rem; }
 .page-about h2 { font-size: 1.25rem; }
 .page-about li { margin-bottom: .35rem; }
+
+/* More players */
+details.more { position: relative; }
+details.more summary { list-style: none; }
+details.more summary::-webkit-details-marker { display: none; }
+details.more summary::after { content: "▾"; font-size: .75rem; margin-left: .15rem; }
+.more-list { position: absolute; top: calc(100% + 6px); left: 50%; transform: translateX(-50%); z-index: 11; width: 270px;
+  background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: .5rem; box-shadow: 0 10px 30px rgba(0,0,0,.15); }
+.more-list a { display: block; padding: .45rem .6rem; border-radius: 6px; text-decoration: none; color: var(--deep); font-weight: 600; font-size: .92rem; }
+.more-list a:hover { background: #e6eeec; }
+.more-list .rss { border-top: 1px solid var(--line); margin: .4rem 0 0; padding: .6rem .6rem .2rem; font-size: .8rem; color: var(--muted); }
+.more-list code { display: block; overflow-wrap: anywhere; font-size: .72rem; margin: .3rem 0 .5rem; color: var(--ink); }

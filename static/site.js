@@ -51,3 +51,19 @@ document.addEventListener("click", function (ev) {
     );
   });
 })();
+
+// "More players": copy the RSS link; close the list when clicking elsewhere.
+document.addEventListener("click", function (ev) {
+  var b = ev.target.closest("[data-copy-rss]");
+  if (b) {
+    var url = b.getAttribute("data-copy-rss");
+    (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(
+      function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy RSS link"; }, 1800); },
+      function () { b.textContent = "Select the link above"; }
+    );
+    return;
+  }
+  document.querySelectorAll("details.more[open]").forEach(function (d) {
+    if (!d.contains(ev.target)) d.removeAttribute("open");
+  });
+});

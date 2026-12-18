@@ -24,6 +24,12 @@ LINKS = {
     "Apple Podcasts": "https://podcasts.apple.com/podcast/id1796463243",
     "Substack": "https://tradingoff.substack.com",
 }
+RSS = "https://api.substack.com/feed/podcast/3429720/s/186305.rss"
+MORE_PLAYERS = {
+    "YouTube Music": "https://music.youtube.com/playlist?list=PLWiS6LSGP2Bv7qORv-Abhqmmal_CicnzO",
+    "Pocket Casts": "https://pca.st/itunes/1796463243",
+    "Castbox": "https://castbox.fm/channel/id6477985",
+}
 SUBSCRIBE = ('<section class="subscribe"><h2>Get each new episode by email</h2>'
              '<p>One email when a new episode is out, through our Substack. No spam.</p>'
              '<iframe src="https://tradingoff.substack.com/embed" title="Subscribe by email" loading="lazy" '
@@ -181,6 +187,7 @@ def page(path, title, body, description="", extra_head="", canonical=None):
     nav = "".join(
         f'<a href="{href}"{" aria-current=page" if path.startswith(href) else ""}>{label}</a>' for label, href in NAV)
     listen = " · ".join(f'<a href="{u}">{k}</a>' for k, u in LINKS.items())
+    more = "".join(f'<a href="{u}">{k}</a>' for k, u in MORE_PLAYERS.items())
     buttons = "".join(f'<a class="pill" href="{u}">{ICONS[k]}<span>{k}</span></a>' for k, u in LINKS.items())
     doc = f"""<!DOCTYPE html>
 <html lang="en">
@@ -199,6 +206,7 @@ def page(path, title, body, description="", extra_head="", canonical=None):
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="{SHOW} (podcast feed)" href="{RSS}">
 {extra_head}
 </head>
 <body>
@@ -209,6 +217,13 @@ def page(path, title, body, description="", extra_head="", canonical=None):
 <div class="listenbar">
   <span class="label">Listen on</span>
   {buttons}
+  <details class="more">
+    <summary class="pill">More players</summary>
+    <div class="more-list">
+      {more}
+      <p class="rss">Any other app: add the show by its RSS feed.<br><code>{RSS}</code><br><button type="button" class="pill" data-copy-rss="{RSS}">Copy RSS link</button></p>
+    </div>
+  </details>
   <button type="button" class="pill share" data-share>Send to my phone</button>
   <div id="share-panel" class="share-panel" hidden>
     <p><strong>Scan with your phone's camera</strong> to open this page there.</p>
