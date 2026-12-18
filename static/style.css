@@ -121,3 +121,9 @@ main:has(.vgrid) { max-width: 1060px; }
   .hero-logo { width: 120px; height: 120px; }
   .share-panel { right: .5rem; left: .5rem; width: auto; }
 }
+
+/* About page: slightly smaller text */
+.page-about { font-size: .93rem; }
+.page-about h1 { font-size: 1.9rem; }
+.page-about h2 { font-size: 1.25rem; }
+.page-about li { margin-bottom: .35rem; }

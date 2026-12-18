@@ -14,9 +14,9 @@ Eric Young is a researcher at SINTEF Ocean in Trondheim studying the trade-offs 
 ## How the show works
 
 - Guests come from every side of the debate. Hearing one guest does not mean the show agrees with them.
-- Every guest reviews their episode before it is published, and can ask for cuts.
+- Every guest reviews their episode before it is published, which means this is not *journalism* but *dissemination*.
 - Episodes are long on purpose, so people can explain a position in full rather than in a soundbite.
-- The show is made by Eric with production help from April.
+- The show is funded in connection with Eric's PhD and is unaffiliated with any organizations whatsoever, including any involved in deep sea mining activities or opposition.
 
 ## Contact
 

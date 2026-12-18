@@ -359,7 +359,7 @@ def build_content(urls):
         fields = dict(l.split(":", 1) for l in meta.strip().splitlines() if ":" in l)
         title = fields.get("title", f.stem).strip()
         desc = fields.get("description", "").strip()
-        urls.append(page(f"/{f.stem}/", title, md(body), desc))
+        urls.append(page(f"/{f.stem}/", title, f'<div class="prose page-{f.stem}">' + md(body) + "</div>", desc))
 
 
 def build_redirects():
