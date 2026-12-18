@@ -1,0 +1,41 @@
+In this episode, Andrew Thaler — deep-sea ecologist, conservation technologist, and recent witness before the U.S. House Natural Resources Committee — lays out a position that resists the normal pro/anti DSM categorization. Drawing on nearly two decades of work across industry, NGOs, and policy forums, Andrew argues that impacts to the abyssal plain should be treated as effectively permanent and that this should frame the path forward around prioritizing resiliency of the ecosystems should mining occur. That assumption, he suggests, should shape the design of protected areas, monitoring systems, and regulatory triggers from the outset.
+
+The conversation covered several underexplored issues:
+-Why hydrothermal vents and polymetallic nodules present fundamentally different governance questions
+-The “discovery problem” — how new ecosystem discoveries mid-operation could challenge adaptive management
+-Why substitution arguments with terrestrial mining are often overstated
+-Structural critiques of the ISA’s unitary mining code
+-The geopolitical and market risks of unilateral U.S. action under DSHMRA
+
+Thaler describes himself as both an idealist and a pragmatist. Mining may happen, he suggests — but if it does, it should proceed stepwise, cautiously, and under a framework that assumes permanence rather than recovery.
+
+Follow Andrew
+LinkedIn: https://www.linkedin.com/in/andrew-thaler-293a9220/
+Bluesky: @drandrewthaler.bsky.social
+Blackbeard Biologic: https://blackbeardbiologic.com/
+
+Chapters
+00:00 Welcome and Introduction to Andrew Thaler
+02:10 From Marine Ecology to Policy Arenas
+07:55 Working Between Sectors
+12:40 The Governance Challenge of the Global Commons
+18:05 Risk, Uncertainty, and Abyssal Ecosystems
+24:38 Stability Over Centuries to Millennia
+30:50 Political Timelines vs. Geological Reality
+36:45 Industry, NGOs, and Diverging Incentives
+41:22 Irreversibility and Long-Term Consequences
+46:30 Scientific Evidence and Policy Interpretation
+52:15 Congressional Testimony and Public Framing
+58:40 What Responsible Governance Would Require
+63:10 Closing Reflections: Managing Risk Beyond Our Lifetimes
+
+Resources Mentioned
+Statement to U.S. House Natural Resources Committee - https://www.southernfriedscience.com/the-urgency-does-not-exist-my-statement-on-deep-sea-mining-to-the-subcommittee-on-energy-and-mineral-resources/
+
+Publications & Media
+Deep Sea Mining Observer (archived) https://dsmobserver.com/
+Southern Fried Science: https://www.southernfriedscience.com
+
+Technical & Scientific Tools
+OpenCTD (open-source oceanographic instrument project)
+NOAA ocean exploration: https://oceanexplorer.noaa.gov/
