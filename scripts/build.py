@@ -29,10 +29,10 @@ SUBSCRIBE = ('<section class="subscribe"><h2>Get each new episode by email</h2>'
              '<iframe src="https://tradingoff.substack.com/embed" title="Subscribe by email" loading="lazy" '
              'height="150" scrolling="no"></iframe></section>')
 ICONS = {
-    "YouTube": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2s-.2-1.6-.9-2.3c-.9-.9-1.9-.9-2.3-1C16.6 3.6 12 3.6 12 3.6s-4.6 0-7.8.3c-.4.1-1.4.1-2.3 1C1.2 5.6 1 7.2 1 7.2S.8 9.1.8 11v1.8c0 1.9.2 3.8.2 3.8s.2 1.6.9 2.3c.9.9 2 .9 2.5 1 1.8.2 7.6.2 7.6.2s4.6 0 7.8-.3c.4-.1 1.4-.1 2.3-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.8V11c0-1.9-.2-3.8-.2-3.8zM9.7 15.3V8.6l6.2 3.4-6.2 3.3z"/></svg>',
-    "Spotify": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zm5 15.9a.7.7 0 0 1-.9.2c-2.6-1.6-5.8-1.9-9.6-1a.7.7 0 1 1-.3-1.3c4.1-.9 7.7-.5 10.6 1.2.3.2.4.6.2.9zm1.3-3a.9.9 0 0 1-1.2.3c-2.9-1.8-7.4-2.3-10.9-1.3a.9.9 0 0 1-.5-1.7c4-1.2 8.9-.6 12.3 1.5.4.2.5.8.3 1.2zm.1-3.1C14.9 8.7 9 8.5 5.6 9.5a1 1 0 1 1-.6-2c3.9-1.2 10.4-1 14.4 1.4a1 1 0 1 1-1 1.8z"/></svg>',
-    "Apple Podcasts": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a10 10 0 0 0-3.6 19.3l.3-2A8 8 0 1 1 20 12a8 8 0 0 1-4.7 7.3l.3 2A10 10 0 0 0 12 1zm0 4a6 6 0 0 0-3 11.2l.3-2.2a4 4 0 1 1 5.4 0l.3 2.2A6 6 0 0 0 12 5zm0 4.2a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8zm-1.3 5c-.6 0-.9.4-.9 1l.7 6c.1.6.5.8 1.5.8s1.4-.2 1.5-.8l.7-6c0-.6-.3-1-.9-1h-2.6z"/></svg>',
-    "Substack": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v2.5H3zm0 4.7h18v2.5H3zm0 4.8h18V22l-9-5-9 5z"/></svg>',
+    "YouTube": '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M23 7.2s-.2-1.6-.9-2.3c-.9-.9-1.9-.9-2.3-1C16.6 3.6 12 3.6 12 3.6s-4.6 0-7.8.3c-.4.1-1.4.1-2.3 1C1.2 5.6 1 7.2 1 7.2S.8 9.1.8 11v1.8c0 1.9.2 3.8.2 3.8s.2 1.6.9 2.3c.9.9 2 .9 2.5 1 1.8.2 7.6.2 7.6.2s4.6 0 7.8-.3c.4-.1 1.4-.1 2.3-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.8V11c0-1.9-.2-3.8-.2-3.8zM9.7 15.3V8.6l6.2 3.4-6.2 3.3z"/></svg>',
+    "Spotify": '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zm5 15.9a.7.7 0 0 1-.9.2c-2.6-1.6-5.8-1.9-9.6-1a.7.7 0 1 1-.3-1.3c4.1-.9 7.7-.5 10.6 1.2.3.2.4.6.2.9zm1.3-3a.9.9 0 0 1-1.2.3c-2.9-1.8-7.4-2.3-10.9-1.3a.9.9 0 0 1-.5-1.7c4-1.2 8.9-.6 12.3 1.5.4.2.5.8.3 1.2zm.1-3.1C14.9 8.7 9 8.5 5.6 9.5a1 1 0 1 1-.6-2c3.9-1.2 10.4-1 14.4 1.4a1 1 0 1 1-1 1.8z"/></svg>',
+    "Apple Podcasts": '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 1a10 10 0 0 0-3.6 19.3l.3-2A8 8 0 1 1 20 12a8 8 0 0 1-4.7 7.3l.3 2A10 10 0 0 0 12 1zm0 4a6 6 0 0 0-3 11.2l.3-2.2a4 4 0 1 1 5.4 0l.3 2.2A6 6 0 0 0 12 5zm0 4.2a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8zm-1.3 5c-.6 0-.9.4-.9 1l.7 6c.1.6.5.8 1.5.8s1.4-.2 1.5-.8l.7-6c0-.6-.3-1-.9-1h-2.6z"/></svg>',
+    "Substack": '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M3 3h18v2.5H3zm0 4.7h18v2.5H3zm0 4.8h18V22l-9-5-9 5z"/></svg>',
 }
 NAV = [("Start here", "/start-here/"), ("Episodes", "/episodes/"), ("Topics", "/topics/"), ("About", "/about/")]
 
@@ -44,6 +44,8 @@ def load(name):
 
 
 EPISODES = load("episodes.json")
+import hashlib
+VERSION = hashlib.sha1(((ROOT / "static" / "style.css").read_bytes() + (ROOT / "static" / "site.js").read_bytes())).hexdigest()[:8]
 TOPICS = load("topics.json")
 REDIRECTS = load("redirects.json")
 TOPIC = {t["slug"]: t for t in TOPICS}
@@ -192,7 +194,7 @@ def page(path, title, body, description="", extra_head="", canonical=None):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{canonical}">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v={VERSION}">
 <meta property="og:image" content="{SITE}/logo-512.jpg">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/favicon-64.png" type="image/png">
@@ -223,7 +225,7 @@ def page(path, title, body, description="", extra_head="", canonical=None):
   <p>Hosted by Eric Young. Guests review their episode before it is published. <a href="/about/">About the show</a></p>
 </footer>
 <script src="/vendor/qrcode.js" defer></script>
-<script src="/site.js" defer></script>
+<script src="/site.js?v={VERSION}" defer></script>
 </body>
 </html>
 """
