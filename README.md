@@ -1,16 +1,16 @@
 # The Elements of Deep Sea Mining: website
 
-**This page is the behind-the-scenes folder for our website. To see the website itself, click here: [elementspod.github.io](https://elementspod.github.io)**
+**This page is the behind-the-scenes folder for our website. To see the website itself, click here: [elementspod.com](https://elementspod.com)**
 
 ## Pages on the website
 
-- [Home page](https://elementspod.github.io)
-- [All episodes](https://elementspod.github.io/episodes/)
-- [Topics](https://elementspod.github.io/topics/)
-- [Start here](https://elementspod.github.io/start-here/)
-- [The EJN episode (short link)](https://elementspod.github.io/ejn)
+- [Home page](https://elementspod.com)
+- [All episodes](https://elementspod.com/episodes/)
+- [Topics](https://elementspod.com/topics/)
+- [Start here](https://elementspod.com/start-here/)
+- [The EJN episode (short link)](https://elementspod.com/ejn)
 
-The website is still a **preview**. Don't share it with guests yet. Once Eric approves it, it will move to **elementspod.com**, and that is the link to share.
+The website is **live at elementspod.com**. That is the link to share.
 
 ## What to do for each new episode
 
