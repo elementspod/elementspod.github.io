@@ -9,7 +9,7 @@ The argument over deep-sea mining is loud and often one-sided at a time. This sh
 
 ## The host
 
-Eric Young is a researcher at SINTEF Ocean in Trondheim studying the trade-offs of critical mineral supply chains. He is currently a visiting researcher at the University of Manitoba. He started the podcast because he kept hearing smart people talk past each other.
+Eric Young is a researcher at SINTEF Ocean in Trondheim studying the trade-offs of critical mineral supply chains. He is currently a visiting researcher at the University of Manitoba. He started the podcast because he kept hearing smart people talk past each other. [Connect with Eric on LinkedIn](https://www.linkedin.com/in/ericxyoung).
 
 ## How the show works
 
@@ -22,4 +22,4 @@ Eric Young is a researcher at SINTEF Ocean in Trondheim studying the trade-offs 
 
 Ideas for guests, corrections or questions: [eric@elementspod.com](mailto:eric@elementspod.com)
 
-Listen on [YouTube](https://www.youtube.com/@ElementsPod), [Spotify](https://open.spotify.com/show/0cTLvd4CZZ4m4GVgmFrGZS), [Apple Podcasts](https://podcasts.apple.com/podcast/id1796463243), or subscribe to the [newsletter](https://tradingoff.substack.com).
+The show is available on all podcast players and on [YouTube](https://www.youtube.com/@ElementsPod). To get each new episode by email, subscribe to the [newsletter on Substack](https://tradingoff.substack.com).
