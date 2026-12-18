@@ -1,0 +1,25 @@
+title: About the show
+description: What The Elements of Deep Sea Mining is, who makes it, and how it works.
+---
+# About the show
+
+*The Elements of Deep Sea Mining* is a long-form interview podcast about mining the deep seabed for nickel, cobalt, copper, manganese and other minerals.
+
+The argument over deep-sea mining is loud and often one-sided at a time. This show slows it down. Each episode takes one guest's piece of the puzzle and asks what they know, what they are unsure of, and which trade-offs they think matter most. Guests have included mining companies and their critics, marine scientists, geologists, regulators, international lawyers, Pacific civil society, market analysts, historians and journalists.
+
+## The host
+
+Eric Young is a researcher at SINTEF Ocean in Trondheim and a PhD candidate in ethics at Western Norway University of Applied Sciences (HVL), where he studies the trade-offs in deep-sea mining. He is currently a visiting researcher at the University of Manitoba. He started the podcast because he kept hearing smart people talk past each other.
+
+## How the show works
+
+- Guests come from every side of the debate. Hearing one guest does not mean the show agrees with them.
+- Every guest reviews their episode before it is published, and can ask for cuts.
+- Episodes are long on purpose, so people can explain a position in full rather than in a soundbite.
+- The show is made by Eric with production help from April.
+
+## Contact
+
+Ideas for guests, corrections or questions: [eric@elementspod.com](mailto:eric@elementspod.com)
+
+Listen on [YouTube](https://www.youtube.com/@ElementsPod), [Spotify](https://open.spotify.com/show/0cTLvd4CZZ4m4GVgmFrGZS), [Apple Podcasts](https://podcasts.apple.com/podcast/id1796463243), or subscribe to the [newsletter](https://tradingoff.substack.com).

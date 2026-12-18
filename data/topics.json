@@ -1,0 +1,50 @@
+[
+ {
+  "slug": "law",
+  "title": "Law and Governance of the Deep Seabed",
+  "short": "Law and governance",
+  "playlist": "PLHPDf2NtZIzU",
+  "question": "Who decides, and under what rules?",
+  "blurb": "The law of the sea, the International Seabed Authority and the Mining Code, US rules under DSHMRA, the Cook Islands' national approach, and the policy fight around them, with lawyers, regulators, campaigners and Pacific voices."
+ },
+ {
+  "slug": "science",
+  "title": "Ocean Science and Biology",
+  "short": "Ocean science",
+  "playlist": "PLBZcfat5cpi0",
+  "question": "What lives on the abyssal seafloor, what would mining do to it, and how do scientists find out?",
+  "blurb": "Deep-sea ecology, environmental impacts, exploration, baseline research and how science informs policy, with marine biologists, ecologists and both industry-funded and independent researchers."
+ },
+ {
+  "slug": "resources",
+  "title": "Resource Evaluation: Geology, Assessment and Processing",
+  "short": "Resource evaluation",
+  "playlist": "PLUhEU_o0IJkI",
+  "question": "How much is down there, how sure are we, and what would it take to turn it into metal?",
+  "blurb": "Nodule and crust geology, critical minerals, resource estimates and their critics, and processing, with geologists, mineral-systems researchers and metallurgists."
+ },
+ {
+  "slug": "economics",
+  "title": "Economics, Markets and Geopolitics",
+  "short": "Economics and geopolitics",
+  "playlist": "PLTd6Klfeynt0",
+  "question": "Does deep-sea mining pay, for whom, and who controls the supply chain?",
+  "blurb": "Metal markets, company finances, investment, trade, the history of mineral scarcity and China's role, with analysts, investors, company leaders, historians and critics of growth."
+ },
+ {
+  "slug": "ethics",
+  "title": "Ethics, Values and Disagreement",
+  "short": "Ethics and disagreement",
+  "playlist": "PLQbxthpbR7nM",
+  "question": "What should we weigh, and how do people who disagree talk to each other?",
+  "blurb": "The ethics of deep-sea mining, trade-offs and values in environmental decisions, uncertainty, systems thinking and conflict, including a live debate and the case for stopping before it starts."
+ },
+ {
+  "slug": "news",
+  "title": "News Roundups and Journalism",
+  "short": "News and journalism",
+  "playlist": "PLJ8L9GkYEfL0",
+  "question": "What happened, and why does it matter?",
+  "blurb": "Regular deep-sea mining news roundups with journalist Elyse Hauser, plus conversations with the reporters covering the story."
+ }
+]
