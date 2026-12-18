@@ -22,7 +22,17 @@ LINKS = {
     "YouTube": "https://www.youtube.com/@ElementsPod",
     "Spotify": "https://open.spotify.com/show/0cTLvd4CZZ4m4GVgmFrGZS",
     "Apple Podcasts": "https://podcasts.apple.com/podcast/id1796463243",
-    "Newsletter": "https://tradingoff.substack.com",
+    "Substack": "https://tradingoff.substack.com",
+}
+SUBSCRIBE = ('<section class="subscribe"><h2>Get each new episode by email</h2>'
+             '<p>One email when a new episode is out, through our Substack. No spam.</p>'
+             '<iframe src="https://tradingoff.substack.com/embed" title="Subscribe by email" loading="lazy" '
+             'height="150" scrolling="no"></iframe></section>')
+ICONS = {
+    "YouTube": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2s-.2-1.6-.9-2.3c-.9-.9-1.9-.9-2.3-1C16.6 3.6 12 3.6 12 3.6s-4.6 0-7.8.3c-.4.1-1.4.1-2.3 1C1.2 5.6 1 7.2 1 7.2S.8 9.1.8 11v1.8c0 1.9.2 3.8.2 3.8s.2 1.6.9 2.3c.9.9 2 .9 2.5 1 1.8.2 7.6.2 7.6.2s4.6 0 7.8-.3c.4-.1 1.4-.1 2.3-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.8V11c0-1.9-.2-3.8-.2-3.8zM9.7 15.3V8.6l6.2 3.4-6.2 3.3z"/></svg>',
+    "Spotify": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zm5 15.9a.7.7 0 0 1-.9.2c-2.6-1.6-5.8-1.9-9.6-1a.7.7 0 1 1-.3-1.3c4.1-.9 7.7-.5 10.6 1.2.3.2.4.6.2.9zm1.3-3a.9.9 0 0 1-1.2.3c-2.9-1.8-7.4-2.3-10.9-1.3a.9.9 0 0 1-.5-1.7c4-1.2 8.9-.6 12.3 1.5.4.2.5.8.3 1.2zm.1-3.1C14.9 8.7 9 8.5 5.6 9.5a1 1 0 1 1-.6-2c3.9-1.2 10.4-1 14.4 1.4a1 1 0 1 1-1 1.8z"/></svg>',
+    "Apple Podcasts": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a10 10 0 0 0-3.6 19.3l.3-2A8 8 0 1 1 20 12a8 8 0 0 1-4.7 7.3l.3 2A10 10 0 0 0 12 1zm0 4a6 6 0 0 0-3 11.2l.3-2.2a4 4 0 1 1 5.4 0l.3 2.2A6 6 0 0 0 12 5zm0 4.2a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8zm-1.3 5c-.6 0-.9.4-.9 1l.7 6c.1.6.5.8 1.5.8s1.4-.2 1.5-.8l.7-6c0-.6-.3-1-.9-1h-2.6z"/></svg>',
+    "Substack": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v2.5H3zm0 4.7h18v2.5H3zm0 4.8h18V22l-9-5-9 5z"/></svg>',
 }
 NAV = [("Start here", "/start-here/"), ("Episodes", "/episodes/"), ("Topics", "/topics/"), ("About", "/about/")]
 
@@ -169,6 +179,7 @@ def page(path, title, body, description="", extra_head="", canonical=None):
     nav = "".join(
         f'<a href="{href}"{" aria-current=page" if path.startswith(href) else ""}>{label}</a>' for label, href in NAV)
     listen = " · ".join(f'<a href="{u}">{k}</a>' for k, u in LINKS.items())
+    buttons = "".join(f'<a class="pill" href="{u}">{ICONS[k]}<span>{k}</span></a>' for k, u in LINKS.items())
     doc = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -182,14 +193,28 @@ def page(path, title, body, description="", extra_head="", canonical=None):
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{canonical}">
 <link rel="stylesheet" href="/style.css">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="{SITE}/logo-512.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {extra_head}
 </head>
 <body>
 <header class="site">
-  <a class="brand" href="/"><span class="mark" aria-hidden="true">Ds</span><span>{SHOW}</span></a>
+  <a class="brand" href="/"><img src="/logo-160.jpg" alt="" width="40" height="40"><span>{SHOW}</span></a>
   <nav>{nav}</nav>
 </header>
+<div class="listenbar">
+  <span class="label">Listen on</span>
+  {buttons}
+  <button type="button" class="pill share" data-share>Send to my phone</button>
+  <div id="share-panel" class="share-panel" hidden>
+    <p><strong>Scan with your phone's camera</strong> to open this page there.</p>
+    <div class="qr"></div>
+    <p class="share-url"></p>
+    <p><button type="button" class="pill" data-copy>Copy link</button> <button type="button" class="pill ghost" data-close>Close</button></p>
+  </div>
+</div>
 <main>
 {body}
 </main>
@@ -197,6 +222,8 @@ def page(path, title, body, description="", extra_head="", canonical=None):
   <p>Listen on {listen}</p>
   <p>Hosted by Eric Young. Guests review their episode before it is published. <a href="/about/">About the show</a></p>
 </footer>
+<script src="/vendor/qrcode.js" defer></script>
+<script src="/site.js" defer></script>
 </body>
 </html>
 """
@@ -206,6 +233,21 @@ def page(path, title, body, description="", extra_head="", canonical=None):
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(doc, encoding="utf-8")
     return canonical
+
+
+def facade(e, big=False):
+    t = esc(clean_title(e["title"]))
+    q = "maxresdefault" if big else "hqdefault"
+    return (f'<button type="button" class="yt-facade" data-yt="{e["yt"]}" aria-label="Play #{e["num"]} {t}">'
+            f'<img src="https://i.ytimg.com/vi/{e["yt"]}/{q}.jpg" alt="" loading="lazy" '
+            f'onerror="this.onerror=null;this.src=\'https://i.ytimg.com/vi/{e["yt"]}/hqdefault.jpg\'">'
+            '<span class="play" aria-hidden="true"></span></button>')
+
+
+def video_card(e):
+    return (f'<li class="vcard"><div class="video">{facade(e)}</div>'
+            f'<a class="card-link" href="/episodes/{e["num"]}/"><span class="num">#{e["num"]}</span> {esc(clean_title(e["title"]))}</a>'
+            f'<span class="meta">{nice_date(e["date"])}{" · " + duration(e["secs"]) if e["secs"] else ""}</span></li>')
 
 
 def card(e):
@@ -229,8 +271,7 @@ def build_episode(e, urls):
             f"<h1>{esc(t)}</h1>",
             '<div class="tags">' + "".join(
                 f'<a class="tag" href="/topics/{s}/">{esc(TOPIC[s]["title"])}</a>' for s in e["topics"] if s in TOPIC) + "</div>",
-            f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{e["yt"]}" title="{esc(t)}" loading="lazy" '
-            'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>',
+            f'<div class="video">{facade(e, big=True)}</div>',
             f'<p class="listen">Watch on <a href="{yt}">YouTube</a> · Listen on <a href="{LINKS["Spotify"]}">Spotify</a> · '
             f'<a href="{LINKS["Apple Podcasts"]}">Apple Podcasts</a></p>']
     if summary:
@@ -250,6 +291,7 @@ def build_episode(e, urls):
     nav.append('<a href="/episodes/">All episodes</a>')
     if i < len(nums) - 1:
         nav.append(f'<a href="/episodes/{nums[i + 1]}/">#{nums[i + 1]} →</a>')
+    body.append(SUBSCRIBE)
     body.append('<p class="pager">' + " · ".join(nav) + "</p>")
     ld = {
         "@context": "https://schema.org", "@type": "PodcastEpisode", "episodeNumber": e["num"], "name": t,
@@ -287,18 +329,23 @@ def build_lists(urls):
 def build_home(urls):
     eps = sorted(EPISODES, key=lambda e: -e["num"])
     latest = eps[0]
-    body = [f'<section class="hero"><h1>{SHOW}</h1><p class="lede">{TAGLINE} Miners, marine scientists, regulators, lawyers, '
+    body = [f'<section class="hero"><img class="hero-logo" src="/logo-512.jpg" alt="{SHOW} logo" width="180" height="180"><div><h1>{SHOW}</h1><p class="lede">{TAGLINE} Miners, marine scientists, regulators, lawyers, '
             'Pacific communities, campaigners and journalists, each given the time to explain what they know, what they are unsure of, '
             'and which trade-offs they think matter most.</p>'
             '<p class="cta"><a class="button" href="/start-here/">New here? Start here</a> '
-            f'<a class="button ghost" href="/episodes/{latest["num"]}/">Latest: #{latest["num"]}</a></p></section>',
-            "<h2>Latest episodes</h2>", '<ul class="cards">' + "".join(card(e) for e in eps[:6]) + "</ul>",
-            '<p><a href="/episodes/">All episodes →</a></p>', "<h2>Browse by topic</h2>", '<ul class="topics">']
+            f'<a class="button ghost" href="/episodes/{latest["num"]}/">Latest: #{latest["num"]}</a></p></div></section>',
+            f'<h2>Latest: #{latest["num"]} {esc(clean_title(latest["title"]))}</h2>',
+            f'<div class="video">{facade(latest, big=True)}</div>',
+            f'<p><a href="/episodes/{latest["num"]}/">Show notes and chapters →</a></p>',
+            SUBSCRIBE,
+            "<h2>Browse by topic</h2>", '<ul class="topics">']
     for t in TOPICS:
         body.append(f'<li><a href="/topics/{t["slug"]}/"><strong>{esc(t["title"])}</strong></a><span class="q">{esc(t["question"])}</span></li>')
     body.append("</ul>")
+    body.append("<h2>All episodes</h2>")
+    body.append('<ul class="vgrid">' + "".join(video_card(e) for e in eps[1:]) + "</ul>")
     ld = {"@context": "https://schema.org", "@type": "PodcastSeries", "name": SHOW, "url": SITE, "description": TAGLINE,
-          "author": {"@type": "Person", "name": "Eric Young"}, "sameAs": list(LINKS.values())}
+          "author": {"@type": "Person", "name": "Eric Young"}, "sameAs": list(LINKS.values()), "image": SITE + "/logo-512.jpg"}
     urls.append(page("/", SHOW, "\n".join(body), TAGLINE,
                      f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'))
 
