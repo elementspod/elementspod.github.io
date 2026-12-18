@@ -7,7 +7,7 @@ data; it never deletes an episode or a topic, so a failed fetch is harmless.
 Sources (no API key needed):
   - the channel's RSS feed (latest 15 uploads)
   - each topic playlist's RSS feed (latest 15 items)
-  - an episode's watch page, once, for its full description
+  - an episode's watch page, only if no feed carried its description
 An episode is any upload whose title starts with "#<number>". Shorts and
 other uploads are ignored.
 """
@@ -92,6 +92,8 @@ def main():
 
     for t in topics:
         for item in feed_entries(f"https://www.youtube.com/feeds/videos.xml?playlist_id={t['playlist']}"):
+            if item["desc"]:
+                feed_desc.setdefault(item["yt"], item["desc"])
             ep = by_yt.get(item["yt"])
             if ep and t["slug"] not in ep["topics"]:
                 ep["topics"].append(t["slug"])
@@ -103,9 +105,11 @@ def main():
         note = NOTES / f"{ep['yt']}.txt"
         if note.exists() and ep.get("secs"):
             continue
-        desc, secs = watch_page(ep["yt"])
-        if desc is None:
-            desc = feed_desc.get(ep["yt"])
+        desc = feed_desc.get(ep["yt"])
+        secs = None
+        if not desc or not ep.get("secs"):
+            page_desc, secs = watch_page(ep["yt"])
+            desc = desc or page_desc
         if desc and not note.exists():
             note.write_text(desc, encoding="utf-8")
             changed = True
