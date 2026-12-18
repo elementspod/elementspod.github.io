@@ -51,6 +51,8 @@ def load(name):
 
 EPISODES = load("episodes.json")
 import hashlib
+GC = "https://elementspod.goatcounter.com/count"
+GC_JS = "https://gc.zgo.at/count.js"
 VERSION = hashlib.sha1(((ROOT / "static" / "style.css").read_bytes() + (ROOT / "static" / "site.js").read_bytes())).hexdigest()[:8]
 TOPICS = load("topics.json")
 REDIRECTS = load("redirects.json")
@@ -187,8 +189,8 @@ def page(path, title, body, description="", extra_head="", canonical=None):
     nav = "".join(
         f'<a href="{href}"{" aria-current=page" if path.startswith(href) else ""}>{label}</a>' for label, href in NAV)
     listen = " · ".join(f'<a href="{u}">{k}</a>' for k, u in LINKS.items())
-    more = "".join(f'<a href="{u}">{k}</a>' for k, u in MORE_PLAYERS.items())
-    buttons = "".join(f'<a class="pill" href="{u}">{ICONS[k]}<span>{k}</span></a>' for k, u in LINKS.items())
+    more = "".join(f'<a href="{u}" data-goatcounter-click="player/{k.lower().replace(' ', '-')}" data-goatcounter-title="Player: {k}">{k}</a>' for k, u in MORE_PLAYERS.items())
+    buttons = "".join(f'<a class="pill" href="{u}" data-goatcounter-click="player/{k.lower().replace(' ', '-')}" data-goatcounter-title="Player: {k}">{ICONS[k]}<span>{k}</span></a>' for k, u in LINKS.items())
     doc = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -208,6 +210,7 @@ def page(path, title, body, description="", extra_head="", canonical=None):
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="{SHOW} (podcast feed)" href="{RSS}">
 {extra_head}
+<script data-goatcounter="{GC}" async src="{GC_JS}"></script>
 </head>
 <body>
 <header class="site">
@@ -384,7 +387,11 @@ def build_redirects():
         d.parent.mkdir(parents=True, exist_ok=True)
         d.write_text(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title>'
                      f'<link rel="canonical" href="{target}"><meta name="robots" content="noindex">'
-                     f'<meta http-equiv="refresh" content="0; url={dest}"></head>'
+                     f'<meta http-equiv="refresh" content="2; url={dest}">'
+                     f'<script>window.goatcounter={{no_onload:true}};function go(){{location.replace("{dest}")}}setTimeout(go,1500)</script>'
+                     f'<script data-goatcounter="{GC}" async src="{GC_JS}" '
+                     f'onload="try{{goatcounter.count({{path:location.pathname,title:\'Short link {esc(src)}\'}})}}catch(e){{}}setTimeout(go,250)" onerror="go()"></script>'
+                     f'</head>'
                      f'<body><p><a href="{dest}">Continue to {esc(dest)}</a></p></body></html>', encoding="utf-8")
 
 

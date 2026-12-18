@@ -4,6 +4,7 @@ document.addEventListener("click", function (ev) {
   if (!btn) return;
   ev.preventDefault();
   var id = btn.getAttribute("data-yt");
+  try { window.goatcounter && window.goatcounter.count({ path: "video/" + id, title: "Play: " + (btn.getAttribute("aria-label") || id), event: true }); } catch (e) {}
   var frame = document.createElement("iframe");
   frame.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1";
   frame.title = btn.getAttribute("aria-label") || "Episode video";
@@ -66,4 +67,11 @@ document.addEventListener("click", function (ev) {
   document.querySelectorAll("details.more[open]").forEach(function (d) {
     if (!d.contains(ev.target)) d.removeAttribute("open");
   });
+});
+
+// Count "Send to my phone" and "Copy RSS link" use.
+document.addEventListener("click", function (ev) {
+  var b = ev.target.closest("[data-share],[data-copy-rss]");
+  if (!b || !window.goatcounter) return;
+  try { window.goatcounter.count({ path: b.hasAttribute("data-share") ? "share/phone" : "player/rss-copy", title: b.textContent.trim(), event: true }); } catch (e) {}
 });
