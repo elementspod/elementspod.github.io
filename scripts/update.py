@@ -77,6 +77,10 @@ def main():
     feed_desc = {c["yt"]: c["desc"] for c in channel}
     for c in channel:
         m = re.match(r"\s*#(\d+)", c["title"])
+        if c["yt"] in by_yt and c["title"] and by_yt[c["yt"]]["title"] != c["title"]:
+            print(f"  title updated: {by_yt[c['yt']]['title']} -> {c['title']}")
+            by_yt[c["yt"]]["title"] = c["title"]
+            changed = True
         if not m or c["yt"] in by_yt:
             continue
         num = int(m.group(1))
