@@ -9,7 +9,7 @@ The argument over deep-sea mining is loud and often one-sided at a time. This sh
 
 ## The host
 
-Eric Young is a researcher at SINTEF Ocean in Trondheim and a PhD candidate in ethics at Western Norway University of Applied Sciences (HVL), where he studies the trade-offs in deep-sea mining. He is currently a visiting researcher at the University of Manitoba. He started the podcast because he kept hearing smart people talk past each other.
+Eric Young is a researcher at SINTEF Ocean in Trondheim studying the trade-offs of critical mineral supply chains. He is currently a visiting researcher at the University of Manitoba. He started the podcast because he kept hearing smart people talk past each other.
 
 ## How the show works
 
