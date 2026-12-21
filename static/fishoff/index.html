@@ -31,14 +31,22 @@ ul{padding-left:1.2em}li{margin:.35em 0}
 .tl li b{display:inline-block;min-width:7.5em}
 small{color:var(--soft);font-size:14px}
 a{color:var(--flagtx)}
+form fieldset{border:0;padding:0;margin:0 0 18px}legend{font:800 20px Archivo,sans-serif;margin-bottom:6px;padding:0}
+label{display:block;font-weight:600;margin:16px 0 6px}label.opt{font-weight:400;margin:0;padding:10px 0;display:flex;gap:10px;align-items:center;min-height:44px;border-bottom:1px solid var(--line)}
+input[type=radio]{width:20px;height:20px;accent-color:#ff5a1f}
+textarea{width:100%;min-height:70px;font:16px/1.5 Inter,sans-serif;padding:10px 12px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+button{font:600 16px Inter,sans-serif;min-height:44px;padding:10px 18px;border-radius:6px;border:2px solid var(--lake);background:var(--lake);color:#fff;cursor:pointer}
+button.alt{background:transparent;color:var(--ink)}
+textarea:focus,button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ff5a1f;outline-offset:2px}
 </style>
 </head>
 <body>
 <header class="band"><div class="w">
- <span class="tag">For Ian · Dec 21, 2026</span>
+ <span class="tag">For Ian · from Claude · Dec 21, 2026</span>
  <h1>Winter Fish-Off 2027: the short version</h1>
- <p>Hey Ian, I've been digging into the Fish Off over the last couple of days, looking at the website, the ticketing, and what the other derbies around here are doing. Here are the options we've talked through so far.</p>
- <p>Nothing's decided. It's a starting point for when we sit down. There are three things to choose for March 13: the website, how tickets get sold, and the push to sell them. Have a read and tell me what you think. – Eric</p>
+ <p>Hey Ian, it's Claude, the AI assistant Eric has been working with. Eric asked me to dig into the Fish Off, so I've looked at your website, the ticketing options, and what the other derbies around here are doing.</p>
+ <p>Below are the options we've talked through so far. Nothing's decided. There are three things to choose for March 13: the website, how tickets get sold, and the push to sell them. There's a mock-up of a new site to look at, and at the bottom you can answer a few questions and send them straight back to Eric.</p>
 </div></header>
 
 <section class="band"><div class="w">
@@ -52,10 +60,10 @@ a{color:var(--flagtx)}
   <li>The News page hasn't been updated since December 2023. There's no map, no email address and no Facebook or Instagram links, and the main headline reads "Winter fish of".</li>
   <li>Every fix has to wait on St.Amant.</li>
  </ul>
- <p><b>Three options. Which one do you want?</b></p>
- <div class="row"><b>A. Fix the current site</b><span class="fee">$0</span><p>St.Amant keeps running it, and we send them a fix list. It costs nothing, but every change still waits on them.</p></div>
- <div class="row"><b>B. Your own Squarespace site</b><span class="fee">$32/mo</span><p>You edit it yourself with drag and drop. It's the same tool as the marina site, and we'd write the pages for you. About C$384 a year.</p></div>
- <div class="row pick"><b>C. We build it, you text changes</b><span class="fee">$0</span><p>A new site with tickets, prizes, rules, map and the St.Amant story. You never log in: text Eric a change and it's done, usually the same day. Hosting is free, your domains stay yours, and it's live by mid-January. Our pick.</p></div>
+ <p><b>Three options. Which one do you want?</b> Here is <a href="mockup/">a mock-up of what option C could look like</a>, built from your current content.</p>
+ <div class="row"><b>A. Fix the current site</b><span class="fee">$0</span><p><b>Plus:</b> free, no change for St.Amant. <b>Minus:</b> every fix and update still waits on them, and the buyer list stays in their system.</p></div>
+ <div class="row"><b>B. Your own Squarespace site</b><span class="fee">$32/mo</span><p><b>Plus:</b> you edit it yourself with drag and drop, same tool as the marina site, and we write the pages. <b>Minus:</b> about C$384 a year, and the updating is on you. <a href="https://www.squarespace.com/pricing">Squarespace pricing</a></p></div>
+ <div class="row pick"><b>C. We build it, you text changes</b><span class="fee">$0</span><p><b>Plus:</b> free hosting, you never log in (text Eric a change and it's done, usually the same day), your domains stay yours, live by mid-January. <b>Minus:</b> you rely on Eric for changes. <a href="mockup/">See the mock-up</a> · <a href="https://pages.github.com/">how the hosting works</a>. Our pick.</p></div>
 </div></section>
 
 <section class="band ice"><div class="w">
@@ -66,7 +74,7 @@ a{color:var(--flagtx)}
  <div class="row"><b>Ticket Tailor</b><span class="fee">$4.20</span><div class="bar"><i style="width:50%"></i></div><p>About $1 a ticket on top of card fees. Ready-made QR tickets, check-in app and buyer list. Embeds on the new site. Refer a friend: discount codes, but personal codes per buyer would be made by hand.</p></div>
  <div class="row pick"><b>Our own checkout</b><span class="fee">$3.20</span><div class="bar"><i style="width:38%"></i></div><p>Card fees only (Stripe, 2.9% + 30¢). We build the checkout, QR tickets, phone check-in and buyer list into the site. Cheapest and fully yours, but it has to be tested before early-bird sales open. Refer a friend: built in, with a personal share link on every ticket and the reward tracked automatically.</p></div>
  <p class="rec">Our pick: build our own if it's tested and working by early January. If not, use Ticket Tailor this year and switch next year. Walk-ups on the day go on the marina's card reader.</p>
- <small>On 1,000 tickets averaging $85, that's roughly $7,400 in fees with Eventbrite, $3,800 with Ticket Tailor, and $2,800 with our own. Rates from each company's Canadian pricing, Dec 2026.</small>
+ <small>On 1,000 tickets averaging $85, that's roughly $7,400 in fees with Eventbrite, $3,800 with Ticket Tailor, and $2,800 with our own. Rates from each company's pricing, Dec 2026: <a href="https://www.eventbrite.ca/organizer/pricing/">Eventbrite</a>, <a href="https://www.tickettailor.com/en-us/pricing">Ticket Tailor</a>, <a href="https://stripe.com/en-ca/pricing">Stripe</a>.</small>
 </div></section>
 
 <section class="band"><div class="w">
@@ -93,18 +101,39 @@ a{color:var(--flagtx)}
  </ul>
 </div></section>
 
-<section class="band"><div class="w">
- <h2>What we need from you</h2>
- <ul>
-  <li>Today: can people buy 2027 tickets right now, and how big is your email list?</li>
-  <li>2027 prices and the early-bird end date.</li>
-  <li>The prize list and sponsors so far, with logos.</li>
-  <li>Past buyers' emails, if St.Amant can share them.</li>
-  <li>Good photos from past years.</li>
-  <li>Your pick for the website: A, B or C.</li>
-  <li>Which ticket option you want, and the refer-a-friend reward.</li>
- </ul>
- <small>Just text or email them to Eric.</small>
+<section class="band" id="reply"><div class="w">
+ <h2>Your answers</h2>
+ <p>Answer what you can, then tap Send. It opens a text message with your answers filled in; pick Eric and send. Nothing is saved on this page.</p>
+ <form id="f" autocomplete="off">
+  <fieldset><legend>Website</legend>
+   <label class="opt"><input type="radio" name="web" value="A. Fix the current site" id="wa"> A. Fix the current site</label>
+   <label class="opt"><input type="radio" name="web" value="B. My own Squarespace site" id="wb"> B. My own Squarespace site</label>
+   <label class="opt"><input type="radio" name="web" value="C. You build it, I text changes" id="wc"> C. You build it, I text changes</label>
+  </fieldset>
+  <fieldset><legend>Tickets</legend>
+   <label class="opt"><input type="radio" name="tix" value="Eventbrite" id="ta"> Eventbrite</label>
+   <label class="opt"><input type="radio" name="tix" value="Ticket Tailor" id="tb"> Ticket Tailor</label>
+   <label class="opt"><input type="radio" name="tix" value="Our own checkout" id="tc"> Our own checkout</label>
+  </fieldset>
+  <label for="q1">Can people buy 2027 tickets right now? How big is your email list?</label><textarea id="q1"></textarea>
+  <label for="q2">2027 prices and early-bird end date</label><textarea id="q2"></textarea>
+  <label for="q3">Refer-a-friend: what should the friend save, and what does the referrer get?</label><textarea id="q3"></textarea>
+  <label for="q4">Prizes and sponsors so far, and can St.Amant share past buyers' emails?</label><textarea id="q4"></textarea>
+  <label for="q5">Anything else, or anything you don't like?</label><textarea id="q5"></textarea>
+  <div class="btns"><button type="submit" id="send">Send to Eric by text</button><button type="button" id="copy" class="alt">Copy answers</button></div>
+  <p id="msg" role="status"></p>
+  <textarea id="copybox" readonly aria-label="Your answers" hidden></textarea>
+ </form>
+ <small>Photos and sponsor logos: just text them to Eric.</small>
 </div></section>
+<script>
+{
+const $=i=>document.getElementById(i);
+const pick=n=>{const r=document.querySelector('input[name="'+n+'"]:checked');return r?r.value:''};
+const text=()=>{const L=[['Website',pick('web')],['Tickets',pick('tix')]];document.querySelectorAll('#f textarea:not(#copybox)').forEach(t=>{const v=t.value.trim();if(v)L.push([t.labels[0].textContent,v])});return 'Fish Off answers from Ian\n\n'+L.filter(x=>x[1]).map(x=>x[0]+': '+x[1]).join('\n\n')};
+$('f').addEventListener('submit',e=>{e.preventDefault();location.href='sms:?&body='+encodeURIComponent(text());$('msg').textContent='If no text message opened, tap Copy answers and paste them into a text to Eric.'});
+$('copy').addEventListener('click',async()=>{const t=text();try{await navigator.clipboard.writeText(t);$('msg').textContent='Copied. Paste into a text or email to Eric.'}catch(e){const b=$('copybox');b.hidden=false;b.value=t;b.select();$('msg').textContent='Select all and copy from the box.'}});
+}
+</script>
 </body>
 </html>
