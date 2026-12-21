@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fish Off options</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#08192a);--ink:light-dark(#0c1d2c,#e8f1f8);--soft:light-dark(#4b5d6c,#a9bccb);--ice:light-dark(#e6f1f9,#0f2638);--line:light-dark(#d3e2ee,#1f3a52);--lake:#0b3a5b;--flag:#ff5a1f;--flagtx:light-dark(#c83d0a,#ff8a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Archivo,Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(32px,6vw,48px)}h2{font-size:clamp(24px,4vw,32px)}
+p,li{max-width:62ch}
+.band{padding:clamp(26px,5vw,56px) max(5vw,16px)}
+.w{max-width:860px;margin:0 auto}
+header{background:var(--lake);color:#eaf4fb}header p{color:#c9dbe8;font-size:17.5px}
+.tag{display:inline-block;background:var(--flag);color:#fff;font-weight:600;font-size:14px;padding:4px 10px;border-radius:3px;margin-bottom:12px}
+.ice{background:var(--ice)}
+.num{font:800 15px Archivo,sans-serif;color:var(--flagtx);display:block;margin-bottom:4px}
+.rec{border-left:4px solid var(--flag);padding:4px 0 4px 14px;margin:16px 0;font-weight:600}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 6.5em;gap:6px 14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.row b{font:700 19px Archivo,sans-serif}.row .fee{font:800 26px Archivo,sans-serif;text-align:right}
+.row .bar{grid-column:1/-1;height:10px;background:var(--bg);border-radius:5px;position:relative}
+.row .bar i{position:absolute;inset:0 auto 0 0;background:var(--lake);border-radius:5px}
+.row.pick .bar i{background:var(--flag)}.row.pick b{color:var(--flagtx)}
+.row p{grid-column:1/-1;margin:0;font-size:15.5px;color:var(--soft)}
+ul{padding-left:1.2em}li{margin:.35em 0}
+.tl li b{display:inline-block;min-width:7.5em}
+small{color:var(--soft);font-size:14px}
+a{color:var(--flagtx)}
+</style>
+</head>
+<body>
+<header class="band"><div class="w">
+ <span class="tag">For Ian · Dec 21, 2026</span>
+ <h1>Winter Fish-Off 2027: the short version</h1>
+ <p>Three decisions for the March 13 derby: the website, how tickets get sold, and the push to sell them. Here's what we recommend and what it costs.</p>
+</div></header>
+
+<section class="band"><div class="w">
+ <span class="num">1 · Website</span>
+ <h2>We build it. You just text changes.</h2>
+ <ul>
+  <li>A new site with tickets, prizes, rules, schedule, map and parking, sponsors, and the St.Amant story with a donate link.</li>
+  <li>You never log into anything. Text or email Eric what to change ("early bird ends Feb 1", a new prize, a sponsor logo) and it's done, usually the same day.</li>
+  <li>Hosting is free. Your domains stay in your name, with .com and .ca going to the same site.</li>
+  <li>Live by mid-January, in time for early-bird sales.</li>
+ </ul>
+</div></section>
+
+<section class="band ice"><div class="w">
+ <span class="num">2 · Tickets</span>
+ <h2>Three ways to sell them</h2>
+ <p>Fee on a $100 hole. Buyers can be charged the fee instead of you, with any option.</p>
+ <div class="row"><b>Eventbrite</b><span class="fee">$8.40</span><div class="bar"><i style="width:100%"></i></div><p>Familiar to buyers and listed in Eventbrite search. Highest fees, and your buyer list sits inside Eventbrite. Refer a friend: discount codes and tracking links, but no automatic personal link for each buyer.</p></div>
+ <div class="row"><b>Ticket Tailor</b><span class="fee">$4.20</span><div class="bar"><i style="width:50%"></i></div><p>About $1 a ticket on top of card fees. Ready-made QR tickets, check-in app and buyer list. Embeds on the new site. Refer a friend: discount codes, but personal codes per buyer would be made by hand.</p></div>
+ <div class="row pick"><b>Our own checkout</b><span class="fee">$3.20</span><div class="bar"><i style="width:38%"></i></div><p>Card fees only (Stripe, 2.9% + 30¢). We build the checkout, QR tickets, phone check-in and buyer list into the site. Cheapest and fully yours, but it has to be tested before early-bird sales open. Refer a friend: built in, with a personal share link on every ticket and the reward tracked automatically.</p></div>
+ <p class="rec">Our pick: build our own if it's tested and working by early January. If not, use Ticket Tailor this year and switch next year. Walk-ups on the day go on the marina's card reader.</p>
+ <small>On 1,000 tickets averaging $85, that's roughly $7,400 in fees with Eventbrite, $3,800 with Ticket Tailor, and $2,800 with our own. Rates from each company's Canadian pricing, Dec 2026.</small>
+</div></section>
+
+<section class="band"><div class="w">
+ <span class="num">3 · Marketing</span>
+ <h2>12 weeks to sell out, with four other derbies in the way</h2>
+ <p>KidFish (Feb 14), Lac du Bonnet (Feb 27), Brokenhead (about Mar 1) and Gimli (Mar 6) all run first. So sell early, and win on prizes.</p>
+ <ul class="tl">
+  <li><b>Now to Jan 4</b> Holiday "gift a hole" push.</li>
+  <li><b>From day one</b> Refer a friend: every ticket comes with a personal link. The friend saves $10 and you get an extra prize-draw entry (amounts to decide).</li>
+  <li><b>Jan 5 to 31</b> Early bird, with a new prize or sponsor revealed every week.</li>
+  <li><b>February</b> Email past anglers, local radio and papers, family packs.</li>
+  <li><b>Mar 7 to 12</b> Last call: ice report, parking, what to bring.</li>
+  <li><b>Mar 13</b> Derby day. Collect emails at the gate, take photos.</li>
+ </ul>
+</div></section>
+
+<section class="band ice"><div class="w">
+ <span class="num">Right now</span>
+ <h2>Last-minute Christmas gift? Worth a try, if tickets can be bought today</h2>
+ <p>A derby hole is an easy gift for the angler who has everything, and Dec 22 and 23 are still prime days for experience gifts.</p>
+ <ul>
+  <li><b>If 2027 tickets can be bought now</b> (on the current system, or even by e-transfer): send one short email to your list on Dec 22. "Give a hole at the 2027 Fish-Off", with a printable gift certificate to put under the tree. We'll write it and the certificate tonight.</li>
+  <li><b>If not:</b> skip it. Don't email a list with nothing to buy. Save it for the early-bird launch email in early January.</li>
+ </ul>
+</div></section>
+
+<section class="band"><div class="w">
+ <h2>What we need from you</h2>
+ <ul>
+  <li>Today: can people buy 2027 tickets right now, and how big is your email list?</li>
+  <li>2027 prices and the early-bird end date.</li>
+  <li>The prize list and sponsors so far, with logos.</li>
+  <li>Past buyers' emails, if St.Amant can share them.</li>
+  <li>Good photos from past years.</li>
+  <li>Which ticket option you want, and the refer-a-friend reward.</li>
+ </ul>
+ <small>Just text or email them to Eric.</small>
+</div></section>
+</body>
+</html>
